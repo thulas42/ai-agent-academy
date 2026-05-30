@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages } from "next-intl/server";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { rtlLocales, type Locale } from "@/i18n/config";
 import { AuthProvider } from "@/components/providers/AuthProvider";
 import "@/app/globals.css";
@@ -242,6 +243,7 @@ export default async function LocaleLayout({
             {children}
           </NextIntlClientProvider>
         </AuthProvider>
+        <SpeedInsights />
       </body>
     </html>
   );
